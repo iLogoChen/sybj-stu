@@ -1,0 +1,48 @@
+{
+  "name": "siyuan-plugin-templater",
+  "author": "hogmoff",
+  "url": "https://github.com/hogmoff/siyuan-plugin-templater",
+  "version": "0.6.0",
+  "minAppVersion": "3.2.1",
+  "backends": [
+    "windows",
+    "linux",
+    "darwin",
+    "ios",
+    "android",
+    "harmony",
+    "docker"
+  ],
+  "frontends": [
+    "desktop",
+    "mobile",
+    "browser-desktop",
+    "browser-mobile",
+    "desktop-window"
+  ],
+  "displayName": {
+    "default": "Templater",
+    "zh_CN": "模板器",
+    "de_DE": "Templater"
+  },
+  "description": {
+    "default": "Automatically inserts templates when creating new documents based on their path",
+    "zh_CN": "根据新文档的路径，自动插入特定的模板。",
+    "de_DE": "Definierte Vorlagen bei neuen Dokumenten in Abhängigkeit vom Pfad einfügen"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh_CN": "README_zh_CN.md"
+  },
+  "funding": {
+    "openCollective": "",
+    "patreon": "",
+    "github": "",
+    "custom": []
+  },
+  "keywords": [
+    "template",
+    "path",
+    "automation"
+  ]
+}

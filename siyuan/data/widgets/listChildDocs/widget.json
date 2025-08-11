@@ -1,0 +1,34 @@
+{
+  "name": "listChildDocs",
+  "author": "OpaqueGlass",
+  "url": "https://github.com/OpaqueGlass/listChildDocs",
+  "version": "0.4.4",
+  "displayName": {
+    "default": "listChildDocs",
+    "zh_CN": "列出子文档",
+    "en_US": "listChildDocs"
+  },
+  "minAppVersion": "3.0.17",
+  "description": {
+    "default": "Display child-doc list in widget, or insert list into the doc. [English is not fully supported]",
+    "zh_CN": "在挂件里显示文档/大纲列表，或向文档中插入文档/大纲列表",
+    "en_US": "Display child-doc list in widget, or insert list into the doc. [English is not fully supported]"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh_CN": "README.md",
+    "en_US": "README_en_US.md"
+  },
+  "i18n": [
+    "zh_CN",
+    "en_US"
+  ],
+  "funding": {
+    "openCollective": "",
+    "patreon": "",
+    "github": "",
+    "custom": [
+      "https://wj.qq.com/s2/12395364/b69f/"
+    ]
+  }
+}

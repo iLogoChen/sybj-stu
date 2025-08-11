@@ -1,0 +1,149 @@
+{
+  "local-bazaar": {
+    "icon": "2",
+    "plugin": "2",
+    "template": "2",
+    "theme": "2",
+    "widget": "2"
+  },
+  "local-dialogposition": {
+    "dialog-setting": {
+      "height": 929,
+      "left": 320,
+      "top": 51,
+      "width": 1280
+    }
+  },
+  "local-fileposition": {
+    "20200812220555-gletcvy": {
+      "endId": "20240508001403-i1hkh69",
+      "focusEnd": 0,
+      "focusId": "20241125224159-sta0r4a",
+      "focusStart": 0,
+      "rootId": "20200812220555-gletcvy",
+      "scrollTop": 0,
+      "startId": "20241125224159-xf9u8ut"
+    },
+    "20200812220555-lj3enxa": {
+      "endId": "20240508001403-j8ceveg",
+      "focusEnd": 0,
+      "focusId": "20241125224159-vcaj2bv",
+      "focusStart": 0,
+      "rootId": "20200812220555-lj3enxa",
+      "scrollTop": 0,
+      "startId": "20241125224159-8zf3bos"
+    },
+    "20210808180320-c7keqye": {
+      "endId": "20240508000054-mw7uqbd",
+      "focusEnd": 0,
+      "focusId": "20210808180320-nxw9l0l",
+      "focusStart": 0,
+      "rootId": "20210808180320-c7keqye",
+      "scrollTop": 0,
+      "startId": "20210808180320-nxw9l0l"
+    },
+    "20210824201257-3t43a1o": {
+      "endId": "20221114172636-jvqcm8z",
+      "rootId": "20210824201257-3t43a1o",
+      "scrollTop": 0,
+      "startId": "20210824201352-xcqr4t9"
+    },
+    "20240113102857-x1so96d": {
+      "endId": "20250114215221-gt4casn",
+      "focusEnd": 21,
+      "focusId": "20250114215201-n5wax9h",
+      "focusStart": 21,
+      "rootId": "20240113102857-x1so96d",
+      "scrollTop": 0,
+      "startId": "20240113102857-9dh3tuh"
+    }
+  },
+  "local-filespaths": [],
+  "local-plugin-docks": {
+    "monaco-editor": {
+      "monaco-editor-dock-editor": {
+        "icon": "iconCode",
+        "index": 0,
+        "position": "BottomRight",
+        "show": false,
+        "size": {
+          "height": 256,
+          "width": 0
+        },
+        "title": "代码编辑"
+      },
+      "monaco-editor-dock-explorer": {
+        "icon": "icon-monaco-editor-file-tree",
+        "index": 3,
+        "position": "LeftTop",
+        "show": false,
+        "size": {
+          "height": 0,
+          "width": 256
+        },
+        "title": "文件资源管理器"
+      }
+    },
+    "siyuan-drawio-plugin": {
+      "siyuan-drawio-plugindrawio_dock": {
+        "hotkey": "⌥⌘W",
+        "icon": "icon-drawio-standard",
+        "index": 2,
+        "position": "LeftBottom",
+        "show": false,
+        "size": {
+          "height": 0,
+          "width": 200
+        },
+        "title": "draw.io"
+      }
+    },
+    "siyuan-plugin-task-list": {
+      "siyuan-plugin-task-listdock_tab": {
+        "hotkey": "⇧⌘T",
+        "icon": "tl-task",
+        "index": 2,
+        "position": "RightTop",
+        "show": false,
+        "size": {
+          "height": 0,
+          "width": 495
+        },
+        "title": "任务列表"
+      }
+    },
+    "siyuan-tasks": {}
+  },
+  "local-searchkeys": {
+    "col": "",
+    "colTab": "",
+    "keys": [
+      "",
+      "安装",
+      "安卓",
+      "Android"
+    ],
+    "layout": 0,
+    "layoutTab": 0,
+    "replaceKeys": [],
+    "row": "",
+    "rowTab": ""
+  },
+  "plugin-task-list-filters": {
+    "dateRangeFormat": "static",
+    "dockCalendarDisplayMode": "weekly",
+    "dynamicDateRange": "",
+    "staticDateRange": [],
+    "taskFilterWay": "monthRange"
+  },
+  "plugin-task-list-settings": {
+    "infoCardConfig": {
+      "dateTimeDisplayMode": "date",
+      "fieldsForHidden": []
+    },
+    "nodeListForHideTask": [],
+    "taskSortBy": "createdAsc",
+    "taskTreeDisplayMode": "box-doc-task"
+  },
+  "plugin-task-list-taskRangeTabClicked": "doc"
+}

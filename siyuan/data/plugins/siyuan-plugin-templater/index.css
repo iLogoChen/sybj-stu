@@ -1,0 +1,25 @@
+/*!
+ * MIT License
+ *
+ * Copyright (c) 2023 SiYuan 思源笔记
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ *
+ */
+.templater-plugin{margin-bottom:16px;padding-bottom:8px}.templater-plugin .b3-dialog__action{display:flex;justify-content:space-between;align-items:center}.templater-plugin .b3-label{margin-bottom:2px}.templater-plugin .b3-tab-bar{display:flex;border-bottom:1px solid #ccc}.templater-plugin .b3-tab{padding:10px 20px;cursor:pointer;background-color:#f1f1f1;border:1px solid #ccc;border-bottom:none;border-radius:5px 5px 0 0;margin-right:5px}.templater-plugin .b3-tab.b3-tab--active{background-color:#fff;border-bottom-color:#fff;position:relative;z-index:1}.templater-plugin .left-buttons{display:flex;align-items:center}.templater-plugin .right-buttons{display:flex;align-items:center}.templater-plugin .templater-dialog__content{max-height:60vh;overflow-y:auto;padding:8px 0}.templater-plugin .template-rule{margin-bottom:16px;padding:16px;border:1px solid var(--b3-border-color);border-radius:4px;background-color:var(--b3-theme-surface);position:relative}.templater-plugin .tab-content{padding:16px 0 8px 0}.templater-plugin .templater-form-item{margin-bottom:12px}.templater-plugin .templater-tabs{margin-bottom:12px}.templater-plugin .emoji-picker-btn{width:40px;height:40px;font-size:24px;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:0}.templater-plugin .templater-rules-table{margin-top:16px;border-radius:4px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)}.templater-plugin .b3-table{width:100%;border-collapse:collapse}.templater-plugin .b3-table th{background-color:var(--b3-theme-background);color:var(--b3-theme-on-background);text-align:left;padding:12px 16px;font-weight:500;border-bottom:1px solid var(--b3-border-color)}.templater-plugin .b3-table td{padding:12px 16px;border-bottom:1px solid var(--b3-border-color);vertical-align:middle}.templater-plugin .b3-table tr:last-child td{border-bottom:none}.templater-plugin .b3-table tr:nth-child(even){background-color:var(--b3-theme-surface)}.templater-plugin .templater-dialog{padding:16px}.templater-plugin .templater-dialog .b3-button{margin-right:8px}.templater-plugin .templater-dialog .b3-button:last-child{margin-right:0}.templater-plugin .icon-cell{display:flex;justify-content:center;align-items:center}.templater-plugin .icon-cell svg,.templater-plugin .icon-cell img{width:24px;height:24px}.templater-plugin .calendar-icon{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;line-height:1}.templater-plugin .calendar-icon .month{background-color:#e74c3c;color:#fff;width:100%;text-align:center;border-radius:4px 4px 0 0;padding:2px 0;font-size:10px;text-transform:uppercase}.templater-plugin .calendar-icon .day{font-size:16px;font-weight:bold;padding:2px 0}.templater-plugin .templater-text-field{width:100%;padding:8px 12px;border:1px solid var(--b3-border-color);border-radius:4px;background-color:var(--b3-theme-background);color:var(--b3-theme-on-background)}.templater-plugin .templater-text-field:focus{border-color:var(--b3-theme-primary);outline:none}.templater-plugin .template-rules-container{padding:8px}
